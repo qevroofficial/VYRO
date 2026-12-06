@@ -1,38 +1,24 @@
 # VYRO — WEAR THE ATTITUDE.
 
-A premium urban streetwear brand experience and self-initiated concept project. Built with HTML, CSS and vanilla JavaScript.
+Premium streetwear brand concept built with semantic HTML, CSS and vanilla JavaScript.
 
-## Brand direction
-- Category: Premium urban streetwear / fashion & apparel
-- Identity: Individuality, confidence, modern street culture and self-expression
-- Tagline: **WEAR THE ATTITUDE.**
-- Visual language: Bold angular typography, cinematic editorial imagery, monochrome styling and electric-lime accents.
+## Pages
+Home, Shop, Product detail, About, Lookbook, Contact, Bag, Wishlist, FAQ and Size Guide.
 
-## Website pages
-- Home — brand manifesto, campaign feature, editorial entry points and concept newsletter.
-- Shop / Collection — six illustrative pieces with category filters.
-- Product detail — product story and interactive size selection.
-- About — brand DNA and values.
-- Lookbook — visual campaign journal.
-- Contact — front-end enquiry demonstration.
-
-## Experience features
-- Responsive desktop, tablet and mobile layouts, with dedicated compact-phone and wide-tablet breakpoints.
-- Mobile navigation closes on route selection and Escape; keyboard focus is visibly highlighted.
-- Touch-friendly controls, accessible form feedback and reduced-motion support.
-- Sticky navigation with mobile menu.
-- Collection filters for tops, layers, bottoms and sets.
-- Interactive size selector and FAQ.
-- Scroll reveal motion, reading progress and back-to-top control.
-- Collection filtering, expandable FAQs, selectable product sizes and demo form feedback.
-- Reduced-motion accessibility support.
-- SEO descriptions and page titles.
+## Features
+- Responsive editorial layouts and accessible mobile navigation
+- Dark/light theme with saved preference
+- Collection category filters, search and sorting
+- Product details with size selection
+- Browser-local demo bag and wishlist
+- Quantity changes, item removal and subtotal calculation
+- Form validation feedback, keyboard focus and reduced-motion support
+- SEO metadata, favicon, sitemap and robots.txt
 
 ## Concept disclosure
-VYRO is a portfolio concept, not a live apparel retailer. Product names, prices, inventory and campaign copy are illustrative. Checkout, payments, email subscriptions and contact submissions are not connected to backend services.
+VYRO is a portfolio concept, not a live retailer. Product names, images, prices and availability are illustrative. Bag and wishlist data stay in browser local storage. Checkout, payment, inventory, newsletter and contact submissions are not connected to backend services. No order or message is claimed to have been processed.
 
-## Photography and type
-Editorial photography is loaded from Unsplash URLs and fonts from Google Fonts. An internet connection is required for those remote assets.
+## GitHub Pages
+Enable GitHub Pages under Settings → Pages and select GitHub Actions as the deployment source. Expected URL: https://qevroofficial.github.io/VYRO/
 
-## Deploy
-The repository includes `netlify.toml`. Import the repository into Netlify and use the repository root as the publish directory; no build command is required.
+Photography is loaded from Unsplash and typography from Google Fonts; an internet connection is required.

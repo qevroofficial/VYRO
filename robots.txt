@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qevroofficial.github.io/VYRO/sitemap.xml
