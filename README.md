@@ -17,11 +17,14 @@ A premium urban streetwear brand experience and self-initiated concept project. 
 - Contact — front-end enquiry demonstration.
 
 ## Experience features
-- Responsive desktop, tablet and mobile layouts.
+- Responsive desktop, tablet and mobile layouts, with dedicated compact-phone and wide-tablet breakpoints.
+- Mobile navigation closes on route selection and Escape; keyboard focus is visibly highlighted.
+- Touch-friendly controls, accessible form feedback and reduced-motion support.
 - Sticky navigation with mobile menu.
 - Collection filters for tops, layers, bottoms and sets.
 - Interactive size selector and FAQ.
 - Scroll reveal motion, reading progress and back-to-top control.
+- Collection filtering, expandable FAQs, selectable product sizes and demo form feedback.
 - Reduced-motion accessibility support.
 - SEO descriptions and page titles.
 
