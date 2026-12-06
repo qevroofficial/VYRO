@@ -1,24 +1,23 @@
-# VYRO — WEAR THE ATTITUDE.
+# VYRO — WEAR YOUR EDGE
 
-Premium streetwear brand concept built with semantic HTML, CSS and vanilla JavaScript.
+A self-initiated premium streetwear brand and storefront concept built as a static multi-page website for GitHub Pages.
 
 ## Pages
-Home, Shop, Product detail, About, Lookbook, Contact, Bag, Wishlist, FAQ and Size Guide.
+Home, Shop, Product Detail, About, Lookbook, Contact, FAQ, Size Guide, Shipping & Returns, Privacy, Terms, Bag and Wishlist.
 
-## Features
-- Responsive editorial layouts and accessible mobile navigation
-- Dark/light theme with saved preference
-- Collection category filters, search and sorting
-- Product details with size selection
-- Browser-local demo bag and wishlist
-- Quantity changes, item removal and subtotal calculation
-- Form validation feedback, keyboard focus and reduced-motion support
-- SEO metadata, favicon, sitemap and robots.txt
+## Experience
+- Editorial streetwear art direction and responsive layouts
+- Shared design system, navigation, footer and page renderer
+- Catalogue search, category filters and deterministic sorting
+- Product detail and size-selection interactions
+- Browser-local demo bag and wishlist with quantity updates and subtotal calculation
+- Accessible labels, keyboard-operable controls, visible focus and reduced-motion support
+- Per-page metadata, canonical URLs, Open Graph metadata, sitemap, robots and 404 page
 
 ## Concept disclosure
-VYRO is a portfolio concept, not a live retailer. Product names, images, prices and availability are illustrative. Bag and wishlist data stay in browser local storage. Checkout, payment, inventory, newsletter and contact submissions are not connected to backend services. No order or message is claimed to have been processed.
+VYRO is a portfolio concept, not a live retailer. Product imagery, names and PKR prices are illustrative. There is no live inventory, checkout, payment, fulfilment, contact inbox or newsletter service. Bag and wishlist are local browser demonstrations. Forms validate in the browser and never claim to send data.
 
-## GitHub Pages
-Enable GitHub Pages under Settings → Pages and select GitHub Actions as the deployment source. Expected URL: https://qevroofficial.github.io/VYRO/
+## Deploy
+GitHub Actions deploys the repository root to GitHub Pages. Enable GitHub Pages in Settings → Pages and choose GitHub Actions. Expected URL: https://qevroofficial.github.io/VYRO/
 
-Photography is loaded from Unsplash and typography from Google Fonts; an internet connection is required.
+Photography and fonts load from Unsplash and Google Fonts; internet access is required for those assets.
